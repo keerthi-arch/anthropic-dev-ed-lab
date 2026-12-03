@@ -1,0 +1,5 @@
+# Never commit credentials or local environment files.
+.env
+.venv/
+__pycache__/
+*.pyc
